@@ -1,0 +1,10 @@
+# Nmap 7.99 scan initiated Wed Dec 30 22:54:27 2026 as: /usr/lib/nmap/nmap --privileged --script http-vuln* -p 80 -oN Results/09-http.txt 192.168.56.101
+Nmap scan report for 192.168.56.101
+Host is up (0.0024s latency).
+
+PORT   STATE SERVICE
+80/tcp open  http
+|_http-vuln-cve2017-1001000: ERROR: Script execution failed (use -d to debug)
+MAC Address: 08:00:27:ED:8A:6E (Oracle VirtualBox virtual NIC)
+
+# Nmap done at Wed Dec 30 22:54:28 2026 -- 1 IP address (1 host up) scanned in 0.62 seconds

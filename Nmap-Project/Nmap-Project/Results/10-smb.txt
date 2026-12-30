@@ -1,0 +1,14 @@
+# Nmap 7.99 scan initiated Wed Dec 30 22:54:50 2026 as: /usr/lib/nmap/nmap --privileged --script smb-vuln* -p 445 -oN Results/10-smb.txt 192.168.56.101
+Nmap scan report for 192.168.56.101
+Host is up (0.0013s latency).
+
+PORT    STATE SERVICE
+445/tcp open  microsoft-ds
+MAC Address: 08:00:27:ED:8A:6E (Oracle VirtualBox virtual NIC)
+
+Host script results:
+|_smb-vuln-ms10-054: false
+|_smb-vuln-regsvc-dos: ERROR: Script execution failed (use -d to debug)
+|_smb-vuln-ms10-061: false
+
+# Nmap done at Wed Dec 30 22:54:56 2026 -- 1 IP address (1 host up) scanned in 6.01 seconds

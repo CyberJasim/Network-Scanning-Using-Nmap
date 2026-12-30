@@ -63,3 +63,27 @@ CVEs are matched from service names and versions. They were not tested or confir
 ## Conclusion
 
 The target exposes many outdated and unnecessary services. The first priorities are removing the root shell, replacing backdoored or vulnerable software and limiting network access.
+
+## Screenshots
+
+![Screenshot 1](Nmap-Project/Nmap-Project/Screenshots/Screenshot_2026-12-30_23_13_33.png)
+
+![Screenshot 2](Nmap-Project/Nmap-Project/Screenshots/Screenshot_2026-12-30_23_17_42.png)
+
+![Screenshot 3](Nmap-Project/Nmap-Project/Screenshots/Screenshot_2026-12-30_23_18_38.png)
+
+![Screenshot 4](Nmap-Project/Nmap-Project/Screenshots/Screenshot_2026-12-30_23_19_02.png)
+
+![Screenshot 5](Nmap-Project/Nmap-Project/Screenshots/Screenshot_2026-12-30_23_19_16.png)
+
+![Screenshot 6](Nmap-Project/Nmap-Project/Screenshots/Screenshot_2026-12-30_23_19_26.png)
+
+![Screenshot 7](Nmap-Project/Nmap-Project/Screenshots/Screenshot_2026-12-30_23_19_36.png)
+
+![Screenshot 8](Nmap-Project/Nmap-Project/Screenshots/Screenshot_2026-12-30_23_19_59.png)
+
+![Screenshot 9](Nmap-Project/Nmap-Project/Screenshots/Screenshot_2026-12-30_23_22_15.png)
+
+![Screenshot 10](Nmap-Project/Nmap-Project/Screenshots/Screenshot_2026-12-30_23_23_04.png)
+
+![Screenshot 11](Nmap-Project/Nmap-Project/Screenshots/Screenshot_2026-12-30_23_26_14.png)

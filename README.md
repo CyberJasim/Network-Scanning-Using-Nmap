@@ -34,6 +34,7 @@ A reconnaissance exercise against Metasploitable 2, a deliberately vulnerable vi
 ## Summary of results
 
 - The host responded to all 4 pings.
+- Host discovery confirmed 192.168.56.101 was up on the lab network.
 - The default scan found 23 open TCP ports. The full scan found 30.
 - OS detection reported Linux 2.6.9 - 2.6.33, one network hop away.
 - The Xmas scan reported 23 ports as `open|filtered`, meaning they sent no reply.
@@ -45,7 +46,7 @@ A reconnaissance exercise against Metasploitable 2, a deliberately vulnerable vi
 | 1524 | Identified as a root shell | Unauthenticated root access | Remove the bindshell |
 | 21 | vsftpd 2.3.4, anonymous login allowed | Known backdoor in this version (CVE-2011-2523) | Replace the package and disable anonymous access |
 | 139, 445 | Samba 3.0.20, message signing disabled | Command execution (CVE-2007-2447) | Upgrade Samba and require signing |
-| 3632 | distccd open | Command execution if unrestricted (CVE-2004-2687) | Disable or restrict to trusted hosts |
+| 3632 | Listed as distccd in the full scan, version not confirmed | Command execution if unrestricted (CVE-2004-2687) | Disable or restrict to trusted hosts |
 | 6667 | UnrealIRCd, version not shown | Some 3.2.8.1 builds are backdoored | Verify the build or remove the service |
 | 23, 512-514 | Telnet and r-services | Weak or cleartext remote access | Disable and use SSH |
 | 25 | SSLv2 supported, expired certificate | Weak encryption | Disable SSLv2 and renew the certificate |
@@ -55,7 +56,7 @@ CVEs are matched from service names and versions. They were not tested or confir
 
 ## Limitations
 
-- Version and script scans did not cover the seven extra ports found by the full scan.
+- Version and script scans covered the top 1,000 ports only. Of the seven extra ports in the full scan, rpcinfo identified three as RPC services (37553, 50904, 56576); the rest were not version-scanned.
 - One HTTP script and one SMB script failed to run, so those checks are inconclusive.
 - UDP ports were not scanned.
 

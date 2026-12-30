@@ -18,6 +18,7 @@ A reconnaissance exercise against Metasploitable 2, a deliberately vulnerable vi
 | File (in `Results/`) | Command options | Purpose |
 |---|---|---|
 | `01-ping.txt` | `ping` | Connectivity |
+| `02-host.txt` | `-sn` | Host discovery |
 | `03-basic.txt` | default | Top 1,000 TCP ports |
 | `04-full.txt` | `-p- -T4` | All TCP ports |
 | `05-syn.txt` | `-sS` | SYN scan |

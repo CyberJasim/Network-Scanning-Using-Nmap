@@ -66,24 +66,35 @@ The target exposes many outdated and unnecessary services. The first priorities 
 
 ## Screenshots
 
-![Screenshot 1](Nmap-Project/Nmap-Project/Screenshots/Screenshot_2026-12-30_23_13_33.png)
+### Host discovery
+![Host discovery](Nmap-Project/Nmap-Project/Screenshots/Screenshot_2026-12-30_23_13_33.png)
 
-![Screenshot 2](Nmap-Project/Nmap-Project/Screenshots/Screenshot_2026-12-30_23_17_42.png)
+### Basic scan
+![Basic scan](Nmap-Project/Nmap-Project/Screenshots/Screenshot_2026-12-30_23_17_42.png)
 
-![Screenshot 3](Nmap-Project/Nmap-Project/Screenshots/Screenshot_2026-12-30_23_18_38.png)
+### Full scan
+![Full scan](Nmap-Project/Nmap-Project/Screenshots/Screenshot_2026-12-30_23_18_38.png)
 
-![Screenshot 4](Nmap-Project/Nmap-Project/Screenshots/Screenshot_2026-12-30_23_19_02.png)
+### SYN scan
+![SYN scan](Nmap-Project/Nmap-Project/Screenshots/Screenshot_2026-12-30_23_19_02.png)
 
-![Screenshot 5](Nmap-Project/Nmap-Project/Screenshots/Screenshot_2026-12-30_23_19_16.png)
+### Xmas scan
+![Xmas scan](Nmap-Project/Nmap-Project/Screenshots/Screenshot_2026-12-30_23_19_16.png)
 
-![Screenshot 6](Nmap-Project/Nmap-Project/Screenshots/Screenshot_2026-12-30_23_19_26.png)
+### Service scan
+![Service scan](Nmap-Project/Nmap-Project/Screenshots/Screenshot_2026-12-30_23_19_26.png)
 
-![Screenshot 7](Nmap-Project/Nmap-Project/Screenshots/Screenshot_2026-12-30_23_19_36.png)
+### OS detection
+![OS detection](Nmap-Project/Nmap-Project/Screenshots/Screenshot_2026-12-30_23_19_36.png)
 
-![Screenshot 8](Nmap-Project/Nmap-Project/Screenshots/Screenshot_2026-12-30_23_19_59.png)
+### HTTP and SMB vulnerability checks
+![HTTP and SMB vulnerability checks](Nmap-Project/Nmap-Project/Screenshots/Screenshot_2026-12-30_23_19_59.png)
 
-![Screenshot 9](Nmap-Project/Nmap-Project/Screenshots/Screenshot_2026-12-30_23_22_15.png)
+### Default scripts
+![Default scripts](Nmap-Project/Nmap-Project/Screenshots/Screenshot_2026-12-30_23_22_15.png)
 
-![Screenshot 10](Nmap-Project/Nmap-Project/Screenshots/Screenshot_2026-12-30_23_23_04.png)
+### Aggressive scan
+![Aggressive scan](Nmap-Project/Nmap-Project/Screenshots/Screenshot_2026-12-30_23_23_04.png)
 
-![Screenshot 11](Nmap-Project/Nmap-Project/Screenshots/Screenshot_2026-12-30_23_26_14.png)
+### Traceroute
+![Traceroute](Nmap-Project/Nmap-Project/Screenshots/Screenshot_2026-12-30_23_26_14.png)

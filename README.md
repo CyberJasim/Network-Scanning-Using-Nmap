@@ -60,9 +60,6 @@ CVEs are matched from service names and versions. They were not tested or confir
 - One HTTP script and one SMB script failed to run, so those checks are inconclusive.
 - UDP ports were not scanned.
 
-## Conclusion
-
-The target exposes many outdated and unnecessary services. The first priorities are removing the root shell, replacing backdoored or vulnerable software and limiting network access.
 
 ## Screenshots
 
@@ -98,3 +95,8 @@ The target exposes many outdated and unnecessary services. The first priorities 
 
 ### Traceroute
 ![Traceroute](Nmap-Project/Nmap-Project/Screenshots/Screenshot_2026-12-30_23_26_14.png)
+
+
+## Conclusion
+
+The target exposes many outdated and unnecessary services. The first priorities are removing the root shell, replacing backdoored or vulnerable software and limiting network access.
